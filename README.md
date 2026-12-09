@@ -13,6 +13,7 @@ Built for the *Configurable Time Evaluation Engine* coding assignment.
 - [What it does](#what-it-does)
 - [How a rule looks](#how-a-rule-looks)
 - [Running it](#running-it)
+- [Outpt](#Screenshots)
 - [Input format](#input-format)
 - [Rule language reference](#rule-language-reference)
 - [Scenario coverage](#scenario-coverage)
