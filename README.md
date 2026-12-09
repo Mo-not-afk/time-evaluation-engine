@@ -1,6 +1,6 @@
 # Configurable Time Evaluation Engine
 
-[![Build]([https://github.com/Mo-not-afk/time-evaluation-engine/actions/workflows/maven.yml/badge.svg](https://github.com/Mo-not-afk-/time-evaluation-engine/actions/workflows/maven.yml/badge.svg))](https://github.com/Mo-not-afk/time-evaluation-engine/actions/workflows/maven.yml)
+[![Build](https://github.com/Mo-not-afk/time-evaluation-engine/actions/workflows/maven.yml/badge.svg)](https://github.com/Mo-not-afk/time-evaluation-engine/actions/workflows/maven.yml)
 
 A small Java backend that evaluates attendance data against **rules written in YAML** and returns **wages**: named durations (in minutes), not money. New rules, thresholds, weekdays and scopes (day, week, month) are added by editing configuration. No application code changes are needed.
 
