@@ -1,0 +1,32 @@
+# Optional expected values are summed by wage name across result rows, in minutes.
+scenarios:
+  - name: Example A
+    config: config/all-scenarios.yaml
+    input: examples/input-week.json
+    expected:
+      attendance: 2520
+      daily_overtime: 240
+      outside_window: 240
+      sunday_work: 0
+      public_holiday_work: 0
+      weekly_gross_overtime: 120
+      weekly_daily_overtime_accounted: 240
+      weekly_overtime_remaining: 0
+  - name: Example B
+    config: config/test-threshold.yaml
+    input: examples/input-example-b.json
+    expected:
+      attendance: 2760
+      daily_overtime: 120
+      outside_window: 120
+      sunday_work: 0
+      public_holiday_work: 0
+      weekly_gross_overtime: 360
+      weekly_daily_overtime_accounted: 120
+      weekly_overtime_remaining: 240
+  - name: Monthly example
+    config: config/monthly.yaml
+    input: examples/input-month.json
+    expected:
+      monthly_attendance: 9900
+      monthly_daily_overtime: 60

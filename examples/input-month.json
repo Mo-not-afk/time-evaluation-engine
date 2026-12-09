@@ -1,0 +1,32 @@
+{
+  "days": [
+    {"date":"2027-02-01","weekday":"MONDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-02","weekday":"TUESDAY","attendance":[{"start":"09:00","end":"18:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-03","weekday":"WEDNESDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-04","weekday":"THURSDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-05","weekday":"FRIDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-06","weekday":"SATURDAY","attendance":[{"start":"09:00","end":"13:00"}],"expectedDuration":"PT0M","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-07","weekday":"SUNDAY","attendance":[],"expectedDuration":"PT0M","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-08","weekday":"MONDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-09","weekday":"TUESDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-10","weekday":"WEDNESDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-11","weekday":"THURSDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-12","weekday":"FRIDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-13","weekday":"SATURDAY","attendance":[],"expectedDuration":"PT0M","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-14","weekday":"SUNDAY","attendance":[],"expectedDuration":"PT0M","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-15","weekday":"MONDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-16","weekday":"TUESDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-17","weekday":"WEDNESDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-18","weekday":"THURSDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-19","weekday":"FRIDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-20","weekday":"SATURDAY","attendance":[],"expectedDuration":"PT0M","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-21","weekday":"SUNDAY","attendance":[],"expectedDuration":"PT0M","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-22","weekday":"MONDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-23","weekday":"TUESDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-24","weekday":"WEDNESDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-25","weekday":"THURSDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-26","weekday":"FRIDAY","attendance":[{"start":"09:00","end":"17:00"}],"expectedDuration":"PT8H","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-27","weekday":"SATURDAY","attendance":[],"expectedDuration":"PT0M","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false},
+    {"date":"2027-02-28","weekday":"SUNDAY","attendance":[],"expectedDuration":"PT0M","expectedWindow":{"start":"09:00","end":"17:00"},"publicHoliday":false}
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "wages": [
+    {
+      "name": "attendance",
+      "scope": "DAY",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-02",
+      "minutes": 600,
+      "duration": "10:00",
+      "explanation": "duration(attendance=[Interval[start=480, end=1080]]) = 600 minutes"
+    },
+    {
+      "name": "attendance",
+      "scope": "DAY",
+      "startDate": "2026-11-03",
+      "endDate": "2026-11-03",
+      "minutes": 600,
+      "duration": "10:00",
+      "explanation": "duration(attendance=[Interval[start=480, end=1080]]) = 600 minutes"
+    },
+    {
+      "name": "attendance",
+      "scope": "DAY",
+      "startDate": "2026-11-04",
+      "endDate": "2026-11-04",
+      "minutes": 480,
+      "duration": "8:00",
+      "explanation": "duration(attendance=[Interval[start=540, end=1020]]) = 480 minutes"
+    },
+    {
+      "name": "attendance",
+      "scope": "DAY",
+      "startDate": "2026-11-05",
+      "endDate": "2026-11-05",
+      "minutes": 480,
+      "duration": "8:00",
+      "explanation": "duration(attendance=[Interval[start=540, end=1020]]) = 480 minutes"
+    },
+    {
+      "name": "attendance",
+      "scope": "DAY",
+      "startDate": "2026-11-06",
+      "endDate": "2026-11-06",
+      "minutes": 360,
+      "duration": "6:00",
+      "explanation": "duration(attendance=[Interval[start=540, end=900]]) = 360 minutes"
+    },
+    {
+      "name": "attendance",
+      "scope": "DAY",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-07",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "duration(attendance=[]) = 0 minutes"
+    },
+    {
+      "name": "attendance",
+      "scope": "DAY",
+      "startDate": "2026-11-08",
+      "endDate": "2026-11-08",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "duration(attendance=[]) = 0 minutes"
+    },
+    {
+      "name": "daily_overtime",
+      "scope": "DAY",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-02",
+      "minutes": 120,
+      "duration": "2:00",
+      "explanation": "when(weekday() = true, max(subtract(attendance=600 minutes, expectedDuration=480 minutes) = 120 minutes, 0 minutes) = 120 minutes) = 120 minutes"
+    },
+    {
+      "name": "daily_overtime",
+      "scope": "DAY",
+      "startDate": "2026-11-03",
+      "endDate": "2026-11-03",
+      "minutes": 120,
+      "duration": "2:00",
+      "explanation": "when(weekday() = true, max(subtract(attendance=600 minutes, expectedDuration=480 minutes) = 120 minutes, 0 minutes) = 120 minutes) = 120 minutes"
+    },
+    {
+      "name": "daily_overtime",
+      "scope": "DAY",
+      "startDate": "2026-11-04",
+      "endDate": "2026-11-04",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(weekday() = true, max(subtract(attendance=480 minutes, expectedDuration=480 minutes) = 0 minutes, 0 minutes) = 0 minutes) = 0 minutes"
+    },
+    {
+      "name": "daily_overtime",
+      "scope": "DAY",
+      "startDate": "2026-11-05",
+      "endDate": "2026-11-05",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(weekday() = true, max(subtract(attendance=480 minutes, expectedDuration=480 minutes) = 0 minutes, 0 minutes) = 0 minutes) = 0 minutes"
+    },
+    {
+      "name": "daily_overtime",
+      "scope": "DAY",
+      "startDate": "2026-11-06",
+      "endDate": "2026-11-06",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(weekday() = true, max(subtract(attendance=360 minutes, expectedDuration=480 minutes) = -120 minutes, 0 minutes) = 0 minutes) = 0 minutes"
+    },
+    {
+      "name": "daily_overtime",
+      "scope": "DAY",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-07",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(weekday() = false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "daily_overtime",
+      "scope": "DAY",
+      "startDate": "2026-11-08",
+      "endDate": "2026-11-08",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(weekday() = false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "outside_window",
+      "scope": "DAY",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-02",
+      "minutes": 120,
+      "duration": "2:00",
+      "explanation": "duration(minus(attendance=[Interval[start=480, end=1080]], expectedWindow=[Interval[start=540, end=1020]]) = [Interval[start=480, end=540], Interval[start=1020, end=1080]]) = 120 minutes"
+    },
+    {
+      "name": "outside_window",
+      "scope": "DAY",
+      "startDate": "2026-11-03",
+      "endDate": "2026-11-03",
+      "minutes": 120,
+      "duration": "2:00",
+      "explanation": "duration(minus(attendance=[Interval[start=480, end=1080]], expectedWindow=[Interval[start=540, end=1020]]) = [Interval[start=480, end=540], Interval[start=1020, end=1080]]) = 120 minutes"
+    },
+    {
+      "name": "outside_window",
+      "scope": "DAY",
+      "startDate": "2026-11-04",
+      "endDate": "2026-11-04",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "duration(minus(attendance=[Interval[start=540, end=1020]], expectedWindow=[Interval[start=540, end=1020]]) = []) = 0 minutes"
+    },
+    {
+      "name": "outside_window",
+      "scope": "DAY",
+      "startDate": "2026-11-05",
+      "endDate": "2026-11-05",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "duration(minus(attendance=[Interval[start=540, end=1020]], expectedWindow=[Interval[start=540, end=1020]]) = []) = 0 minutes"
+    },
+    {
+      "name": "outside_window",
+      "scope": "DAY",
+      "startDate": "2026-11-06",
+      "endDate": "2026-11-06",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "duration(minus(attendance=[Interval[start=540, end=900]], expectedWindow=[Interval[start=540, end=1020]]) = []) = 0 minutes"
+    },
+    {
+      "name": "outside_window",
+      "scope": "DAY",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-07",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "duration(minus(attendance=[], expectedWindow=[Interval[start=540, end=1020]]) = []) = 0 minutes"
+    },
+    {
+      "name": "outside_window",
+      "scope": "DAY",
+      "startDate": "2026-11-08",
+      "endDate": "2026-11-08",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "duration(minus(attendance=[], expectedWindow=[Interval[start=540, end=1020]]) = []) = 0 minutes"
+    },
+    {
+      "name": "sunday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-02",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(all(not(publicHoliday=false) = true, weekday(7 minutes) = false) = false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "sunday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-03",
+      "endDate": "2026-11-03",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(all(not(publicHoliday=false) = true, weekday(7 minutes) = false) = false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "sunday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-04",
+      "endDate": "2026-11-04",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(all(not(publicHoliday=false) = true, weekday(7 minutes) = false) = false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "sunday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-05",
+      "endDate": "2026-11-05",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(all(not(publicHoliday=false) = true, weekday(7 minutes) = false) = false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "sunday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-06",
+      "endDate": "2026-11-06",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(all(not(publicHoliday=false) = true, weekday(7 minutes) = false) = false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "sunday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-07",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(all(not(publicHoliday=false) = true, weekday(7 minutes) = false) = false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "sunday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-08",
+      "endDate": "2026-11-08",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(all(not(publicHoliday=false) = true, weekday(7 minutes) = true) = true, attendance=0 minutes) = 0 minutes"
+    },
+    {
+      "name": "public_holiday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-02",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(publicHoliday=false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "public_holiday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-03",
+      "endDate": "2026-11-03",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(publicHoliday=false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "public_holiday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-04",
+      "endDate": "2026-11-04",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(publicHoliday=false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "public_holiday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-05",
+      "endDate": "2026-11-05",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(publicHoliday=false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "public_holiday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-06",
+      "endDate": "2026-11-06",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(publicHoliday=false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "public_holiday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-07",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(publicHoliday=false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "public_holiday_work",
+      "scope": "DAY",
+      "startDate": "2026-11-08",
+      "endDate": "2026-11-08",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "when(publicHoliday=false, <skipped>) = 0 minutes"
+    },
+    {
+      "name": "weekly_gross_overtime",
+      "scope": "WEEK",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-08",
+      "minutes": 120,
+      "duration": "2:00",
+      "explanation": "Gross weekly overtime: max(subtract(Total attendance: sum(duration(attendance=[Interval[start=480, end=1080]]) = 600 minutes + duration(attendance=[Interval[start=480, end=1080]]) = 600 minutes + duration(attendance=[Interval[start=540, end=1020]]) = 480 minutes + duration(attendance=[Interval[start=540, end=1020]]) = 480 minutes + duration(attendance=[Interval[start=540, end=900]]) = 360 minutes + duration(attendance=[]) = 0 minutes + duration(attendance=[]) = 0 minutes) = 2520 minutes, Weekly threshold=2400 minutes) = 120 minutes, 0 minutes) = 120 minutes"
+    },
+    {
+      "name": "weekly_daily_overtime_accounted",
+      "scope": "WEEK",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-08",
+      "minutes": 240,
+      "duration": "4:00",
+      "explanation": "Daily overtime already accounted: sum(daily_overtime=120 minutes + daily_overtime=120 minutes + daily_overtime=0 minutes + daily_overtime=0 minutes + daily_overtime=0 minutes + daily_overtime=0 minutes + daily_overtime=0 minutes) = 240 minutes"
+    },
+    {
+      "name": "weekly_overtime_remaining",
+      "scope": "WEEK",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-08",
+      "minutes": 0,
+      "duration": "0:00",
+      "explanation": "Remaining weekly overtime: max(subtract(weekly_gross_overtime=120 minutes, weekly_daily_overtime_accounted=240 minutes) = -120 minutes, 0 minutes) = 0 minutes"
+    }
+  ]
+}

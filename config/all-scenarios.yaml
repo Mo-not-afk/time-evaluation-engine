@@ -1,0 +1,64 @@
+# Durations in expressions are integer minutes. Scope aggregation is explicit.
+wages:
+  - name: attendance
+    scope: DAY
+    expression: { op: duration, args: [{ source: attendance }] }
+  - name: daily_overtime
+    scope: DAY
+    expression:
+      op: when
+      args:
+        - op: weekday
+        - op: max
+          args:
+            - op: subtract
+              args: [{ ref: attendance }, { source: expectedDuration }]
+            - literal: 0
+  - name: outside_window
+    scope: DAY
+    expression:
+      op: duration
+      args:
+        - op: minus
+          args: [{ source: attendance }, { source: expectedWindow }]
+  - name: sunday_work
+    scope: DAY
+    expression:
+      op: when
+      args:
+        - op: all
+          args: [{ op: not, args: [{ source: publicHoliday }] }, { op: weekday, args: [{ literal: 7 }] }]
+        - ref: attendance
+  - name: public_holiday_work
+    scope: DAY
+    expression:
+      op: when
+      args: [{ source: publicHoliday }, { ref: attendance }]
+  - name: weekly_gross_overtime
+    scope: WEEK
+    expression:
+      op: max
+      label: Gross weekly overtime
+      args:
+        - op: subtract
+          args:
+            - op: sum
+              label: Total attendance
+              args:
+                - op: duration
+                  args: [{ source: attendance }]
+            - literal: 2400
+              label: Weekly threshold
+        - literal: 0
+  - name: weekly_daily_overtime_accounted
+    scope: WEEK
+    expression: { op: sum, label: Daily overtime already accounted, args: [{ ref: daily_overtime }] }
+  - name: weekly_overtime_remaining
+    scope: WEEK
+    expression:
+      op: max
+      label: Remaining weekly overtime
+      args:
+        - op: subtract
+          args: [{ ref: weekly_gross_overtime }, { ref: weekly_daily_overtime_accounted }]
+        - literal: 0

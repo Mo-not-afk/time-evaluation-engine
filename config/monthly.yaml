@@ -1,0 +1,22 @@
+# Monthly aggregation example. DAY wages feed MONTH wages through sum().
+wages:
+  - name: attendance
+    scope: DAY
+    expression: { op: duration, args: [{ source: attendance }] }
+  - name: daily_overtime
+    scope: DAY
+    expression:
+      op: when
+      args:
+        - op: weekday
+        - op: max
+          args:
+            - op: subtract
+              args: [{ ref: attendance }, { source: expectedDuration }]
+            - literal: 0
+  - name: monthly_attendance
+    scope: MONTH
+    expression: { op: sum, label: Total attendance in month, args: [{ ref: attendance }] }
+  - name: monthly_daily_overtime
+    scope: MONTH
+    expression: { op: sum, label: Daily overtime in month, args: [{ ref: daily_overtime }] }
