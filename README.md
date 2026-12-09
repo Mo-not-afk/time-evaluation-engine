@@ -197,7 +197,19 @@ Paths are resolved relative to the current directory, so run from the project ro
 | `0` | Evaluation succeeded and all expected values matched (or the menu was quit). |
 | `1` | Evaluation succeeded, but at least one expected value did not match. |
 | `2` | Invalid command, unknown scenario, unreadable or malformed input, invalid rules, or an evaluation error. |
+## Screenshots
 
+### Interactive Scenario Menu
+![Interactive menu](screenshots/01-interactive-menu.png)
+
+### Example A — Daily and Weekly Overtime
+![Example A](screenshots/02-example-a.png)
+
+### Example B — Weekly Overtime Reconciliation
+![Example B](screenshots/03-example-b.png)
+
+### Sunday and Public Holiday Precedence
+![Holiday precedence](screenshots/04-holiday-precedence.png)
 ## Input format
 
 ```json
