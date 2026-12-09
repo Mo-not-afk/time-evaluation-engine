@@ -211,6 +211,7 @@ Paths are resolved relative to the current directory, so run from the project ro
 
 ### Sunday and Public Holiday Precedence
 ![Holiday precedence](screenshots/04-holiday-precedence.png)
+
 ## Input format
 
 ```json
